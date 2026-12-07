@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that explores the results of a survey of **630 data professionals**. It looks at who works in data, what they earn, which tools they use, and how easy or hard it is to break into the field.
 
-[survery_secronshot.pdf](https://github.com/user-attachments/files/35981732/survery_secronshot.pdf)
+<img width="1408" height="768" alt="image_2156651c" src="https://github.com/user-attachments/assets/fab6bd0f-b16f-4ee4-8c73-b07a4c13b545" />
 
 
 ## 🎯 Objective
@@ -67,8 +67,8 @@ To turn raw survey responses into clear, interactive insights that answer questi
 ## 👤 Author
 
 **Hassan Mukhtar**
-Computer Science graduate | Data Scientist
+Computer Science Graduate | Data Scientist
 📍 Rawalpindi, Pakistan
-🔗 [LinkedIn](https://www.linkedin.com/in/hassan-mukhtar-753016283/) · [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](https://www.linkedin.com/in/hassan-mukhtar-753016283/) · [GitHub](https://github.com/Hassanmukhtaar)
 
 
